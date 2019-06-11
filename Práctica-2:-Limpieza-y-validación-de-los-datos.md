@@ -1,7 +1,3 @@
-# Práctica 2: Limpieza y validación de los datos
-
-Tipología y ciclo de vida de los datos, práctica 2 - Máster en ciencia de datos - UOC
-
 ## Descripción
 
 En esta práctica de la asignatura Tipología y Ciclo de Vida de los Datos, perteneciente al Máster en Ciencia de Datos de la Universitat Oberta de Catalunya, se elabora un caso práctico orientado a aprender a identificar los datos relevantes para un proyecto analítico y usar las herramientas de integración, limpieza, validación y análisis de las mismas. Dicho caso, trata el dataset Titanic: Machine Learning from Disaster (https://www.kaggle.com/c/titanic).
